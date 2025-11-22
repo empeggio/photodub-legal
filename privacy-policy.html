@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotoDub Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #017757;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .meta {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #017757;
+        }
+
+        h2 {
+            color: #017757;
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #333;
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #017757;
+        }
+
+        a {
+            color: #017757;
+            text-decoration: none;
+            border-bottom: 1px solid #017757;
+        }
+
+        a:hover {
+            color: #fe7030;
+            border-bottom-color: #fe7030;
+        }
+
+        .highlight {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .checkmark {
+            color: #28a745;
+            margin-right: 5px;
+        }
+
+        .footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            h3 {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>PhotoDub Privacy Policy</h1>
+        <div class="meta">
+            <strong>Last Updated:</strong> January 22, 2025<br>
+            <strong>Effective Date:</strong> January 22, 2025
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>PhotoDub ("we," "us," "our") is a photo gallery organization application operated by Doğu Dinmez. This Privacy Policy explains how we collect, use, protect, and share your information when you use the PhotoDub mobile application.</p>
+
+        <div class="highlight">
+            <strong>Key Principle:</strong> Your photos are stored <strong>locally on your device only</strong>. We do not upload your photos to our servers.
+        </div>
+
+        <h2>2. Information We Collect</h2>
+
+        <h3>2.1 Photo Data (Local Storage Only)</h3>
+        <p>PhotoDub accesses your device's photo library to provide core functionality:</p>
+        <ul>
+            <li><strong>Photo file paths and identifiers</strong> (to display photos in the app)</li>
+            <li><strong>Photo metadata</strong> (date taken, filename, file type, resolution)</li>
+            <li><strong>Album organization data</strong> (which albums you've selected for filtering)</li>
+            <li><strong>User decisions</strong> (swipe actions: delete, keep, favorite)</li>
+        </ul>
+
+        <div class="highlight">
+            <strong>IMPORTANT:</strong> Your actual photo files are <strong>NEVER uploaded to our servers</strong>. All photo processing happens locally on your device. When you delete a photo through PhotoDub, it is deleted from your device's photo library permanently.
+        </div>
+
+        <h3>2.2 Session and Crash Recovery Data</h3>
+        <p>To prevent data loss from unexpected app crashes:</p>
+        <ul>
+            <li><strong>Session state</strong> (current photo index, pending deletions)</li>
+            <li><strong>Crash recovery metadata</strong> (timestamp of last save, operation in progress)</li>
+        </ul>
+        <p>This data is stored in your device's local storage (AsyncStorage) and is <strong>never transmitted to external servers</strong>.</p>
+
+        <h3>2.3 Usage Analytics</h3>
+        <p>We collect anonymous usage statistics to improve the app:</p>
+        <ul>
+            <li><strong>Feature usage</strong> (how often users swipe, delete, favorite)</li>
+            <li><strong>Session duration</strong> (how long users spend in the app)</li>
+            <li><strong>Device information</strong> (iOS/Android version, device model, app version)</li>
+            <li><strong>Performance metrics</strong> (app crashes, load times)</li>
+        </ul>
+        <p><strong>Analytics Provider:</strong> RevenueCat SDK<br>
+        <strong>Privacy Policy:</strong> <a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a></p>
+
+        <h3>2.4 E-Commerce Data (Art Print Orders)</h3>
+        <p>If you order art prints through PhotoDub:</p>
+        <ul>
+            <li><strong>Selected photo</strong> (uploaded securely to print service)</li>
+            <li><strong>Shipping address</strong> (to deliver your order)</li>
+            <li><strong>Order history</strong> (past orders, delivery status)</li>
+            <li><strong>Payment information</strong> (processed by Stripe - we never see your card number)</li>
+        </ul>
+        <p><strong>Payment Processor:</strong> Stripe<br>
+        <strong>Privacy Policy:</strong> <a href="https://stripe.com/privacy" target="_blank">https://stripe.com/privacy</a></p>
+
+        <h3>2.5 Technical Data</h3>
+        <ul>
+            <li><strong>IP address</strong> (temporary, for network communication)</li>
+            <li><strong>App logs</strong> (error messages, debugging information)</li>
+            <li><strong>Network usage</strong> (API requests for e-commerce features)</li>
+        </ul>
+
+        <h2>3. How We Use Your Information</h2>
+
+        <h3>3.1 Core App Functionality</h3>
+        <ul>
+            <li>Display your photos in the swipe interface</li>
+            <li>Execute delete, keep, and favorite operations</li>
+            <li>Filter photos by album or media type</li>
+            <li>Organize and manage your photo library</li>
+        </ul>
+
+        <h3>3.2 Crash Recovery</h3>
+        <ul>
+            <li>Save your progress periodically to prevent data loss</li>
+            <li>Restore pending operations after unexpected app crashes</li>
+            <li>Alert you to unsaved changes</li>
+        </ul>
+
+        <h3>3.3 Art Print Orders</h3>
+        <ul>
+            <li>Process your print orders</li>
+            <li>Generate print files from selected photos</li>
+            <li>Communicate order status and shipping updates</li>
+            <li>Handle customer support inquiries</li>
+        </ul>
+
+        <h3>3.4 App Improvement</h3>
+        <ul>
+            <li>Analyze feature usage to prioritize development</li>
+            <li>Monitor app performance and stability</li>
+            <li>Fix bugs and improve user experience</li>
+            <li>Develop new features based on user behavior</li>
+        </ul>
+
+        <h2>4. Information Sharing and Third Parties</h2>
+
+        <h3>4.1 RevenueCat (Analytics & Subscriptions)</h3>
+        <p><strong>What we share:</strong> Anonymous device identifiers, app usage events, in-app purchase information<br>
+        <strong>Privacy Policy:</strong> <a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a></p>
+
+        <h3>4.2 Stripe (Payment Processing)</h3>
+        <p><strong>What we share:</strong> Payment information, shipping address, order details<br>
+        <strong>Security:</strong> PCI-DSS Level 1 certified<br>
+        <strong>Privacy Policy:</strong> <a href="https://stripe.com/privacy" target="_blank">https://stripe.com/privacy</a></p>
+
+        <h3>4.3 Apple/Google (Platform Services)</h3>
+        <p><strong>What we share:</strong> Photo library access requests, crash reports, app analytics<br>
+        <strong>Privacy Policies:</strong></p>
+        <ul>
+            <li>Apple: <a href="https://www.apple.com/privacy/" target="_blank">https://www.apple.com/privacy/</a></li>
+            <li>Google: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+        </ul>
+
+        <h2>5. Data Retention and Deletion</h2>
+
+        <h3>5.1 Photo Data</h3>
+        <ul>
+            <li><strong>Storage:</strong> Local device only (never uploaded)</li>
+            <li><strong>Deletion:</strong> Permanent when you use "Delete" button</li>
+            <li><strong>Backup:</strong> We don't provide cloud backup - use iCloud/Google Photos</li>
+        </ul>
+
+        <h3>5.2 Your Deletion Rights</h3>
+        <p>You can delete your data at any time:</p>
+        <ul>
+            <li><strong>Photos:</strong> Use PhotoDub's delete feature</li>
+            <li><strong>Session data:</strong> Settings > Clear Session Data</li>
+            <li><strong>Account data:</strong> Settings > Delete Account</li>
+            <li><strong>Analytics data:</strong> Email privacy@[your-email].com with your device ID</li>
+        </ul>
+
+        <h2>6. Children's Privacy (COPPA Compliance)</h2>
+        <p>PhotoDub is intended for users <strong>aged 13 and older</strong>.</p>
+        <ul>
+            <li>We do not knowingly collect personal information from children under 13</li>
+            <li>If we discover a user is under 13, we will delete their account immediately</li>
+            <li><strong>Parents:</strong> Contact privacy@[your-email].com if your child has an account</li>
+        </ul>
+
+        <h2>7. Your Privacy Rights</h2>
+
+        <h3>7.1 GDPR Rights (European Economic Area)</h3>
+        <p>If you are located in the EEA, you have the following rights:</p>
+        <ul>
+            <li><span class="checkmark">✅</span> <strong>Right to Access</strong> - Request a copy of your personal data</li>
+            <li><span class="checkmark">✅</span> <strong>Right to Rectification</strong> - Correct inaccurate data</li>
+            <li><span class="checkmark">✅</span> <strong>Right to Erasure</strong> ("Right to be Forgotten") - Delete your data</li>
+            <li><span class="checkmark">✅</span> <strong>Right to Data Portability</strong> - Export your data</li>
+            <li><span class="checkmark">✅</span> <strong>Right to Object</strong> - Stop certain data processing</li>
+        </ul>
+        <p><strong>How to exercise:</strong> Email privacy@[your-email].com<br>
+        <strong>Response time:</strong> Within 30 days</p>
+
+        <h3>7.2 CCPA/CPRA Rights (California Residents)</h3>
+        <p>If you are a California resident, you have the right to:</p>
+        <ul>
+            <li><span class="checkmark">✅</span> <strong>Know</strong> what personal information we collect</li>
+            <li><span class="checkmark">✅</span> <strong>Request Deletion</strong> of your personal information</li>
+            <li><span class="checkmark">✅</span> <strong>Opt-Out</strong> of data sale/sharing</li>
+        </ul>
+
+        <div class="highlight">
+            <strong>IMPORTANT:</strong> PhotoDub does <strong>NOT sell or share</strong> your personal information.
+        </div>
+
+        <h2>8. Data Security</h2>
+        <p>We implement reasonable security measures:</p>
+        <ul>
+            <li><strong>Encryption in transit:</strong> HTTPS/TLS for all network communication</li>
+            <li><strong>Local storage:</strong> iOS Keychain / Android Keystore</li>
+            <li><strong>Payment security:</strong> PCI-DSS compliant via Stripe</li>
+            <li><strong>Photo security:</strong> Sandboxed device storage</li>
+        </ul>
+
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. You will be notified via in-app alert when changes occur. Continued use after changes constitutes acceptance.</p>
+
+        <h2>10. Contact Us</h2>
+        <p>Questions, concerns, or requests?</p>
+        <p><strong>Email:</strong> privacy@[your-email].com<br>
+        <strong>Response Time:</strong> Within 7 business days</p>
+
+        <div class="footer">
+            <strong>PhotoDub Privacy Policy v1.0</strong><br>
+            Effective Date: January 22, 2025 | Last Updated: January 22, 2025<br>
+            <br>
+            <strong>PhotoDub</strong> - Simplify your photo library, protect your privacy.
+        </div>
+    </div>
+</body>
+</html>
